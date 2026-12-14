@@ -10,3 +10,8 @@
 # Divers
 *.log
 .env
+
+# Java / Maven
+target/
+out/
+*.class
